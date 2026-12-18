@@ -1,0 +1,523 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>GarmentApp</RootNamespace>
+    <AssemblyName>GarmentApp</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="zxing">
+      <HintPath>..\packages\ZXing.Net.0.14.0.0\lib\net40\zxing.dll</HintPath>
+    </Reference>
+    <Reference Include="zxing.presentation">
+      <HintPath>..\packages\ZXing.Net.0.14.0.0\lib\net40\zxing.presentation.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BarcodePrintForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BarcodePrintForm.Designer.cs">
+      <DependentUpon>BarcodePrintForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BarcodePrintService.cs" />
+    <Compile Include="CaretHelper.cs" />
+    <Compile Include="DatabaseBackup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DatabaseBackup.Designer.cs">
+      <DependentUpon>DatabaseBackup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Barcoding.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Barcoding.Designer.cs">
+      <DependentUpon>Barcoding.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Booking.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Booking.Designer.cs">
+      <DependentUpon>Booking.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BulkBarcode.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BulkBarcode.Designer.cs">
+      <DependentUpon>BulkBarcode.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BulkSale.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BulkSale.Designer.cs">
+      <DependentUpon>BulkSale.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BulkSalePopUp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BulkSalePopUp.Designer.cs">
+      <DependentUpon>BulkSalePopUp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BulkStockReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BulkStockReport.Designer.cs">
+      <DependentUpon>BulkStockReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Category.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Category.Designer.cs">
+      <DependentUpon>Category.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CategoryName.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CategoryName.Designer.cs">
+      <DependentUpon>CategoryName.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SizeName.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SizeName.Designer.cs">
+      <DependentUpon>SizeName.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TaxName.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TaxName.Designer.cs">
+      <DependentUpon>TaxName.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ClosingFinancialYear.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ClosingFinancialYear.Designer.cs">
+      <DependentUpon>ClosingFinancialYear.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Company.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Company.Designer.cs">
+      <DependentUpon>Company.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomerReport.Designer.cs">
+      <DependentUpon>CustomerReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FinancialYear.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FinancialYear.Designer.cs">
+      <DependentUpon>FinancialYear.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form2.Designer.cs">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GlobalSession.cs" />
+    <Compile Include="Item.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Item.Designer.cs">
+      <DependentUpon>Item.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ItemStatus.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ItemStatus.Designer.cs">
+      <DependentUpon>ItemStatus.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ItemName.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ItemName.Designer.cs">
+      <DependentUpon>ItemName.cs</DependentUpon>
+    </Compile>
+    <Compile Include="login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="login.Designer.cs">
+      <DependentUpon>login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Non-CodedSale.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Non-CodedSale.Designer.cs">
+      <DependentUpon>Non-CodedSale.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Party.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Party.Designer.cs">
+      <DependentUpon>Party.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PaymentTypeMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PaymentTypeMaster.Designer.cs">
+      <DependentUpon>PaymentTypeMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Purchase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase.Designer.cs">
+      <DependentUpon>Purchase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PurchasePopUp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PurchasePopUp.Designer.cs">
+      <DependentUpon>PurchasePopUp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PurchaseReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PurchaseReport.Designer.cs">
+      <DependentUpon>PurchaseReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RejectBarcode.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RejectBarcode.Designer.cs">
+      <DependentUpon>RejectBarcode.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RejectBarcodeReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RejectBarcodeReport.Designer.cs">
+      <DependentUpon>RejectBarcodeReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ShowRejectVoucher.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ShowRejectVoucher.Designer.cs">
+      <DependentUpon>ShowRejectVoucher.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Rent-out.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Rent-out.Designer.cs">
+      <DependentUpon>Rent-out.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Rental-Inventory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Rental-Inventory.Designer.cs">
+      <DependentUpon>Rental-Inventory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RentalCalender.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RentalCalender.Designer.cs">
+      <DependentUpon>RentalCalender.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RetailSale.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RetailSale.Designer.cs">
+      <DependentUpon>RetailSale.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReturnProcess.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReturnProcess.Designer.cs">
+      <DependentUpon>ReturnProcess.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SalePopUp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SalePopUp.Designer.cs">
+      <DependentUpon>SalePopUp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SaleReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SaleReport.Designer.cs">
+      <DependentUpon>SaleReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SalesReturnReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SalesReturnReport.Designer.cs">
+      <DependentUpon>SalesReturnReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SaleTaxReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SaleTaxReport.Designer.cs">
+      <DependentUpon>SaleTaxReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ShowBatchID.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ShowBatchID.Designer.cs">
+      <DependentUpon>ShowBatchID.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ShowPacketID.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ShowPacketID.Designer.cs">
+      <DependentUpon>ShowPacketID.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Size.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Size.Designer.cs">
+      <DependentUpon>Size.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StockReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StockReport.Designer.cs">
+      <DependentUpon>StockReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tax.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tax.Designer.cs">
+      <DependentUpon>Tax.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User.Designer.cs">
+      <DependentUpon>User.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="BarcodePrintForm.resx">
+      <DependentUpon>BarcodePrintForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Barcoding.resx">
+      <DependentUpon>Barcoding.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Booking.resx">
+      <DependentUpon>Booking.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BulkBarcode.resx">
+      <DependentUpon>BulkBarcode.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BulkSale.resx">
+      <DependentUpon>BulkSale.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BulkSalePopUp.resx">
+      <DependentUpon>BulkSalePopUp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BulkStockReport.resx">
+      <DependentUpon>BulkStockReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Category.resx">
+      <DependentUpon>Category.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CategoryName.resx">
+      <DependentUpon>CategoryName.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SizeName.resx">
+      <DependentUpon>SizeName.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TaxName.resx">
+      <DependentUpon>TaxName.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ClosingFinancialYear.resx">
+      <DependentUpon>ClosingFinancialYear.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Company.resx">
+      <DependentUpon>Company.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DatabaseBackup.resx">
+      <DependentUpon>DatabaseBackup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerReport.resx">
+      <DependentUpon>CustomerReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FinancialYear.resx">
+      <DependentUpon>FinancialYear.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form2.resx">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Item.resx">
+      <DependentUpon>Item.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ItemStatus.resx">
+      <DependentUpon>ItemStatus.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ItemName.resx">
+      <DependentUpon>ItemName.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="login.resx">
+      <DependentUpon>login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Non-CodedSale.resx">
+      <DependentUpon>Non-CodedSale.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Party.resx">
+      <DependentUpon>Party.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PaymentTypeMaster.resx">
+      <DependentUpon>PaymentTypeMaster.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Purchase.resx">
+      <DependentUpon>Purchase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PurchasePopUp.resx">
+      <DependentUpon>PurchasePopUp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PurchaseReport.resx">
+      <DependentUpon>PurchaseReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RejectBarcode.resx">
+      <DependentUpon>RejectBarcode.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RejectBarcodeReport.resx">
+      <DependentUpon>RejectBarcodeReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ShowRejectVoucher.resx">
+      <DependentUpon>ShowRejectVoucher.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rent-out.resx">
+      <DependentUpon>Rent-out.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rental-Inventory.resx">
+      <DependentUpon>Rental-Inventory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RentalCalender.resx">
+      <DependentUpon>RentalCalender.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RetailSale.resx">
+      <DependentUpon>RetailSale.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReturnProcess.resx">
+      <DependentUpon>ReturnProcess.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SalePopUp.resx">
+      <DependentUpon>SalePopUp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SaleReport.resx">
+      <DependentUpon>SaleReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SalesReturnReport.resx">
+      <DependentUpon>SalesReturnReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SaleTaxReport.resx">
+      <DependentUpon>SaleTaxReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ShowBatchID.resx">
+      <DependentUpon>ShowBatchID.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ShowPacketID.resx">
+      <DependentUpon>ShowPacketID.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Size.resx">
+      <DependentUpon>Size.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StockReport.resx">
+      <DependentUpon>StockReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tax.resx">
+      <DependentUpon>Tax.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User.resx">
+      <DependentUpon>User.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shopping.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Garment-Shop.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gimg2.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img2.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

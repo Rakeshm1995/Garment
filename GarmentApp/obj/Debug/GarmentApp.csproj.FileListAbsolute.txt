@@ -1,0 +1,160 @@
+E:\GarmentApp\GarmentApp\GarmentApp\bin\Debug\GarmentApp.exe
+E:\GarmentApp\GarmentApp\GarmentApp\bin\Debug\GarmentApp.exe.config
+E:\GarmentApp\GarmentApp\GarmentApp\bin\Debug\zxing.dll
+E:\GarmentApp\GarmentApp\GarmentApp\bin\Debug\zxing.presentation.dll
+E:\GarmentApp\GarmentApp\GarmentApp\bin\Debug\zxing.pdb
+E:\GarmentApp\GarmentApp\GarmentApp\bin\Debug\zxing.xml
+E:\GarmentApp\GarmentApp\GarmentApp\bin\Debug\zxing.presentation.pdb
+E:\GarmentApp\GarmentApp\GarmentApp\bin\Debug\zxing.presentation.xml
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.AccessLicenseKey.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Barcoding.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Booking.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.BulkBarcode.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.BulkSale.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.BulkSalePopUp.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.BulkStockReport.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Category.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Company.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.CustomerReport.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.FinancialYear.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Form1.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Item.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.ItemName.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.LicenseForm.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.login.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Non_CodedSale.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Party.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Properties.Resources.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Purchase.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.PurchasePopUp.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.PurchaseReport.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Rent_out.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Rental_Inventory.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.RetailSale.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.ReturnProcess.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.SalePopUp.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.SaleReport.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.SaleTaxReport.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.ShowBatchID.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.ShowPacketID.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.StockReport.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Tax.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.User.resources
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.csproj.GenerateResource.Cache
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.exe
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.pdb
+E:\GarmentApp\GarmentApp\GarmentApp\bin\Debug\GarmentApp.pdb
+E:\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.RentalCalender.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\bin\Debug\GarmentApp.exe.config
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\bin\Debug\GarmentApp.exe
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\bin\Debug\GarmentApp.pdb
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\bin\Debug\zxing.dll
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\bin\Debug\zxing.presentation.dll
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\bin\Debug\zxing.pdb
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\bin\Debug\zxing.xml
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\bin\Debug\zxing.presentation.pdb
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\bin\Debug\zxing.presentation.xml
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.csproj.AssemblyReference.cache
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.AccessLicenseKey.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Barcoding.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Booking.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.BulkBarcode.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.BulkSale.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.BulkSalePopUp.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.BulkStockReport.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Category.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Company.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.CustomerReport.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.FinancialYear.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Form1.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Item.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.ItemName.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.LicenseForm.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.login.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Non_CodedSale.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Party.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Properties.Resources.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Purchase.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.PurchasePopUp.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.PurchaseReport.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Rent_out.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Rental_Inventory.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.RentalCalender.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.RetailSale.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.ReturnProcess.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.SalePopUp.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.SaleReport.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.SaleTaxReport.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.ShowBatchID.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.ShowPacketID.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.StockReport.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Tax.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.User.resources
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.csproj.GenerateResource.cache
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.csproj.CoreCompileInputs.cache
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.csproj.Up2Date
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.exe
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.pdb
+D:\NEW LAPTOP\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.exe.config
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\bin\Debug\GarmentApp.exe.config
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\bin\Debug\GarmentApp.exe
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\bin\Debug\GarmentApp.pdb
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\bin\Debug\zxing.dll
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\bin\Debug\zxing.presentation.dll
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\bin\Debug\zxing.pdb
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\bin\Debug\zxing.xml
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\bin\Debug\zxing.presentation.pdb
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\bin\Debug\zxing.presentation.xml
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.csproj.AssemblyReference.cache
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.BarcodePrintForm.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Barcoding.Barcoding.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Booking.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.BulkBarcode.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.BulkSale.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.BulkSalePopUp.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.BulkStockReport.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Category.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.CategoryName.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.SizeName.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.TaxName.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.ClosingFinancialYear.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Company.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.DatabaseBackup.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.CustomerReport.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.FinancialYear.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Form1.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.SwitchFinancialYear.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Item.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.ItemStatus.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.ItemName.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.login.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Non_CodedSale.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Party.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.PaymentTypeMaster.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Properties.Resources.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Purchase.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.PurchasePopUp.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.PurchaseReport.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.RejectBarcode.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.RejectBarcodeReport.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.ShowRejectVoucher.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Rent_out.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Rental_Inventory.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.RentalCalender.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.RetailSale.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.ReturnProcess.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.SalePopUp.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.SaleReport.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.SalesReturnReport.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.SaleTaxReport.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.ShowBatchID.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.ShowPacketID.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Size.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.StockReport.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.Tax.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.User.resources
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.csproj.GenerateResource.cache
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.csproj.CoreCompileInputs.cache
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.csproj.Up2Date
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.exe
+D:\Windows Application\Ownn\GarmentApp\GarmentApp\GarmentApp\obj\Debug\GarmentApp.pdb

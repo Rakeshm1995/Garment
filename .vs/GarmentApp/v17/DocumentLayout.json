@@ -1,0 +1,881 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\barcoding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\barcoding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|d:\\windows application\\ownn\\garmentapp\\garmentapp\\garmentapp\\stockreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\stockreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\salesreturnreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\salesreturnreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\retailsale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\retailsale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\retailsale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\retailsale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\rejectbarcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\rejectbarcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\barcoding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\barcoding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\barcodeprintform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\barcodeprintform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\non-codedsale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\non-codedsale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\salepopup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\salepopup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\salesreturnreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\salesreturnreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\purchasepopup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\purchasepopup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\paymenttypemaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\paymenttypemaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\non-codedsale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\non-codedsale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\paymenttypemaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\paymenttypemaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\purchasereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\purchasereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\salereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\salereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\saletaxreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\saletaxreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\stockreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\stockreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\purchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\purchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\barcodeprintform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\barcodeprintform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|GarmentApp||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\globalsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\globalsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\purchasepopup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\purchasepopup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\size.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\size.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\size.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\size.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\returnprocess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\returnprocess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\returnprocess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\returnprocess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\closingfinancialyear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\closingfinancialyear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\closingfinancialyear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\closingfinancialyear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\barcodeprintform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\barcodeprintform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\showbatchid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\showbatchid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\showbatchid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\showbatchid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\showpacketid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\showpacketid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\salepopup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\salepopup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\saletaxreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\saletaxreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\salereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\salereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\purchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\purchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\tax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\tax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\party.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\party.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\financialyear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\financialyear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\garmentapp\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11CB3F69-34EC-4F1A-B21A-CC0BB9BA82FE}|GarmentApp\\GarmentApp.csproj|solutionrelative:garmentapp\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Category.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\Category.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Category.cs",
+              "RelativeToolTip": "GarmentApp\\Category.cs",
+              "ViewState": "AgIAABIAAAAAmJmZmZkVwK0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:50:11.527Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SalesReturnReport.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\SalesReturnReport.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\SalesReturnReport.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\SalesReturnReport.cs",
+              "RelativeToolTip": "GarmentApp\\SalesReturnReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T10:29:18.687Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Barcoding.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Barcoding.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\Barcoding.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Barcoding.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\Barcoding.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:39:57.87Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Barcoding.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Barcoding.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\Barcoding.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Barcoding.cs",
+              "RelativeToolTip": "GarmentApp\\Barcoding.cs",
+              "ViewState": "AgIAAJkDAAAAAAAAAAAuwKUDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T12:32:46.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RetailSale.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\RetailSale.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\RetailSale.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\RetailSale.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\RetailSale.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T10:00:51.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RetailSale.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\RetailSale.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\RetailSale.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\RetailSale.cs",
+              "RelativeToolTip": "GarmentApp\\RetailSale.cs",
+              "ViewState": "AgIAAC4BAAAAzszMzMwQwDQBAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T10:03:34.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "login.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\login.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\login.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\login.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T05:34:35.095Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StockReport.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\StockReport.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\StockReport.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\StockReport.cs",
+              "RelativeToolTip": "GarmentApp\\StockReport.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAuwHMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T10:09:41.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Form1.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\Form1.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Form1.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T06:51:55.401Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Form1.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\Form1.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Form1.cs",
+              "RelativeToolTip": "GarmentApp\\Form1.cs",
+              "ViewState": "AgIAAEQBAAAA/P////8hwFIBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T06:52:02.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SalePopUp.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\SalePopUp.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\SalePopUp.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\SalePopUp.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\SalePopUp.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T05:39:44.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PurchasePopUp.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\PurchasePopUp.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\PurchasePopUp.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\PurchasePopUp.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\PurchasePopUp.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T05:41:39.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Non-CodedSale.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Non-CodedSale.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\Non-CodedSale.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Non-CodedSale.cs",
+              "RelativeToolTip": "GarmentApp\\Non-CodedSale.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAQwMcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T06:42:37.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RejectBarcode.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\RejectBarcode.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\RejectBarcode.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\RejectBarcode.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\RejectBarcode.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T05:06:09.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BarcodePrintForm.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\BarcodePrintForm.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\BarcodePrintForm.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\BarcodePrintForm.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\BarcodePrintForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T06:28:39.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Non-CodedSale.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Non-CodedSale.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\Non-CodedSale.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Non-CodedSale.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\Non-CodedSale.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T10:19:27.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SalesReturnReport.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\SalesReturnReport.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\SalesReturnReport.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\SalesReturnReport.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\SalesReturnReport.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T10:28:45.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PaymentTypeMaster.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\PaymentTypeMaster.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\PaymentTypeMaster.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\PaymentTypeMaster.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\PaymentTypeMaster.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T05:25:03.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PaymentTypeMaster.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\PaymentTypeMaster.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\PaymentTypeMaster.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\PaymentTypeMaster.cs",
+              "RelativeToolTip": "GarmentApp\\PaymentTypeMaster.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T05:27:19.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "StockReport.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\StockReport.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\StockReport.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\StockReport.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\StockReport.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:57:49.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SaleTaxReport.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\SaleTaxReport.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\SaleTaxReport.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\SaleTaxReport.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\SaleTaxReport.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:58:27.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PurchaseReport.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\PurchaseReport.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\PurchaseReport.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\PurchaseReport.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\PurchaseReport.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:59:27.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SaleReport.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\SaleReport.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\SaleReport.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\SaleReport.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\SaleReport.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:56:45.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "login.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\login.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\login.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\login.cs",
+              "RelativeToolTip": "GarmentApp\\login.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAmwDYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T05:34:03.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Purchase.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Purchase.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\Purchase.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Purchase.cs",
+              "RelativeToolTip": "GarmentApp\\Purchase.cs",
+              "ViewState": "AgIAACIDAAAAAAAAAAAAACIDAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T04:50:39.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "GarmentApp",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\GarmentApp.csproj",
+              "RelativeDocumentMoniker": "GarmentApp\\GarmentApp.csproj",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\GarmentApp.csproj",
+              "RelativeToolTip": "GarmentApp\\GarmentApp.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-18T06:36:00.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\App.config",
+              "RelativeDocumentMoniker": "GarmentApp\\App.config",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\App.config",
+              "RelativeToolTip": "GarmentApp\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-09T04:54:38.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BarcodePrintForm.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\BarcodePrintForm.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\BarcodePrintForm.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\BarcodePrintForm.cs",
+              "RelativeToolTip": "GarmentApp\\BarcodePrintForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T06:34:16.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "GlobalSession.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\GlobalSession.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\GlobalSession.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\GlobalSession.cs",
+              "RelativeToolTip": "GarmentApp\\GlobalSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T06:32:54.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PurchasePopUp.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\PurchasePopUp.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\PurchasePopUp.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\PurchasePopUp.cs",
+              "RelativeToolTip": "GarmentApp\\PurchasePopUp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T05:41:41.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Size.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Size.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\Size.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Size.cs",
+              "RelativeToolTip": "GarmentApp\\Size.cs",
+              "ViewState": "AgIAALsAAAAAAAAAAAAAAN8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T10:59:13.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Size.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Size.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\Size.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Size.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\Size.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T10:56:49.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Form2.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\Form2.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Form2.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T06:15:19.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Form2.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\Form2.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Form2.cs",
+              "RelativeToolTip": "GarmentApp\\Form2.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwDIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T06:27:08.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ReturnProcess.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\ReturnProcess.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\ReturnProcess.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\ReturnProcess.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\ReturnProcess.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:58:45.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ClosingFinancialYear.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\ClosingFinancialYear.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\ClosingFinancialYear.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\ClosingFinancialYear.cs*",
+              "RelativeToolTip": "GarmentApp\\ClosingFinancialYear.cs*",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAowH8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T11:54:06.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ReturnProcess.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\ReturnProcess.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\ReturnProcess.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\ReturnProcess.cs",
+              "RelativeToolTip": "GarmentApp\\ReturnProcess.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T06:07:21.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ClosingFinancialYear.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\ClosingFinancialYear.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\ClosingFinancialYear.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\ClosingFinancialYear.cs [Design]*",
+              "RelativeToolTip": "GarmentApp\\ClosingFinancialYear.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T11:42:57.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "BarcodePrintForm.Designer.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\BarcodePrintForm.Designer.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\BarcodePrintForm.Designer.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\BarcodePrintForm.Designer.cs",
+              "RelativeToolTip": "GarmentApp\\BarcodePrintForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T05:38:44.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ShowBatchID.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\ShowBatchID.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\ShowBatchID.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\ShowBatchID.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\ShowBatchID.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T06:21:56.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ShowPacketID.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\ShowPacketID.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\ShowPacketID.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\ShowPacketID.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\ShowPacketID.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T06:21:59.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ShowBatchID.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\ShowBatchID.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\ShowBatchID.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\ShowBatchID.cs",
+              "RelativeToolTip": "GarmentApp\\ShowBatchID.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwBoAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T06:22:14.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Category.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Category.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\Category.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Category.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\Category.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:41:26.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "SalePopUp.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\SalePopUp.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\SalePopUp.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\SalePopUp.cs",
+              "RelativeToolTip": "GarmentApp\\SalePopUp.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAIA5wDcAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T05:39:46.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "SaleTaxReport.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\SaleTaxReport.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\SaleTaxReport.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\SaleTaxReport.cs",
+              "RelativeToolTip": "GarmentApp\\SaleTaxReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T06:08:48.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Program.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\Program.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Program.cs",
+              "RelativeToolTip": "GarmentApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T06:54:58.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "SaleReport.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\SaleReport.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\SaleReport.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\SaleReport.cs",
+              "RelativeToolTip": "GarmentApp\\SaleReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T06:04:04.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Purchase.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Purchase.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\Purchase.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Purchase.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\Purchase.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:19:16.416Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Item.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Item.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\Item.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Item.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\Item.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:52:39.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\User.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\User.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\User.cs",
+              "RelativeToolTip": "GarmentApp\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:55:13.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "User.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\User.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\User.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\User.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\User.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:55:06.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Tax.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Tax.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\Tax.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Tax.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\Tax.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:54:43.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Party.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Party.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\Party.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Party.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\Party.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:54:04.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "FinancialYear.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\FinancialYear.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\FinancialYear.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\FinancialYear.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\FinancialYear.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:52:01.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Company.cs [Design]",
+              "DocumentMoniker": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Company.cs",
+              "RelativeDocumentMoniker": "GarmentApp\\Company.cs",
+              "ToolTip": "D:\\Windows Application\\Ownn\\GarmentApp\\GarmentApp\\GarmentApp\\Company.cs [Design]",
+              "RelativeToolTip": "GarmentApp\\Company.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:42:17.446Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
